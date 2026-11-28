@@ -1,5 +1,10 @@
 # SEFI — historical software prototypes
 
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+
+
 This repository preserves early JavaScript and Python prototypes for the Single Entity Field Interpretation (SEFI), Dynamic Entity Field Integration (DEFI), and geometric worldline modeling. It includes exploratory field and worldline tools, a visualizer, and historical QEC checks. These prototypes use different state representations and have different validation scopes.
 
 - [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY) is the current research source index, including assumptions, computational results, and reproducibility guides.
