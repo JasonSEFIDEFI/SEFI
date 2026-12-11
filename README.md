@@ -22,6 +22,12 @@ This repository preserves early JavaScript and Python prototypes for the Single 
 
 The historical QEC materials include bit/parity checks, majority checks, Pauli-frame diagnostics, geometric residuals, and energy scores. The exact quantum recovery tests are documented in the separate Stack research branches. A repository-wide pass rate for the historical tree has not been established by this audit.
 
+## SEFI — Illustrated Edition
+
+[Read or download the illustrated book (PDF)](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf) — posted December 11, 2026. [Edition details and 21 illustrations](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/tree/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI) · [Earlier textbook editions](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/README.md).
+
+An illustrated author manuscript presenting the original Single Entity Field Interpretation and conceptual field models. Current mathematical results and their assumptions remain documented separately in SEFI-PY.
+
 ## Research synchronization - October 18, 2026
 
 - [Manuscript archive and author-review drafts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/RESEARCH-UPDATE-2026-10-18.md).
