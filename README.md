@@ -20,7 +20,6 @@ This repository preserves early JavaScript and Python prototypes for the Single 
 
 - [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY) is the current research source index, including assumptions, computational results, and reproducibility guides.
 - [SEFI QEC Stack](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack) documents the identity-transport prototype and links to quantum-channel benchmarks.
-- [SEFI Photonics Workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench) compares specified single-photon noise models and matched controls.
 
 The historical QEC materials include bit/parity checks, majority checks, Pauli-frame diagnostics, geometric residuals, and energy scores. The exact quantum recovery tests are documented in the separate Stack research branches. A repository-wide pass rate for the historical tree has not been established by this audit.
 
