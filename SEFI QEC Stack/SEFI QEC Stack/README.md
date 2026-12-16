@@ -1,3 +1,5 @@
+> **Historical archive — December 2026.** The original description below is preserved for provenance and is not a current claim of scientific validity or a verified implementation API. Use the [standalone SEFI QEC Stack](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack) for the documented reference quantum benchmark and legacy pipeline; earlier identity scores are not physical quantum fidelity. [Research programme](https://github.com/JasonSEFIDEFI/Research).
+
 SEFI‑QEC Stack
 A modular quantum‑error‑correction engine built on geometric identity principles from the SEFI canon. The stack provides stabilizer acquisition, syndrome transport, multi‑decoder correction, Pauli‑frame routing, and warp‑residual geometric analysis in a clean, dependency‑free architecture. All directories include __init__.py to support package‑level imports and orchestrated pipeline execution.
 

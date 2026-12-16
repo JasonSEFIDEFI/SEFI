@@ -1,3 +1,5 @@
+> **Historical archive — December 2026.** The original description below is preserved for provenance and is not a current claim of scientific validity or a verified implementation API. Use [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY) for current mathematical research and documented software. [Research programme](https://github.com/JasonSEFIDEFI/Research).
+
 # SEFI‑PY: Single Entity Field Interpretation (Python Core)
 
 SEFI‑PY is a geometric field engine that models a single entity’s identity, autonomy, and dynamic behavior as a layered field. It is the Python implementation of SEFI (Single Entity Field Interpretation), designed to be structurally parallel to SEFI‑JS and suitable for research, simulation, and extension.
