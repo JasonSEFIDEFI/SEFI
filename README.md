@@ -29,3 +29,7 @@ Use a fresh environment; a historical Windows Python environment is tracked and 
 
 ---
 [Previous README (preserved in Git history)](https://github.com/JasonSEFIDEFI/SEFI/blob/4d7fc4d200ea1f88dcc7a63a2c4cb21beb5e2f04/README.md). · [Research programme](https://github.com/JasonSEFIDEFI/Research)
+
+## Rights and attribution
+
+See the existing [research license](LICENSE); commercial use requires prior written permission. Linked images and dependencies retain their specific terms. [Rights, image credits and licensing](https://github.com/JasonSEFIDEFI/Research/blob/main/RIGHTS_AND_LICENSING.md).
